@@ -6,7 +6,7 @@ Website portofolio statis (HTML + CSS + JavaScript murni, tanpa build).
 ```
 index.html      → isi halaman (Home, Tentang, Portofolio)
 css/style.css   → semua tampilan
-js/main.js      → bintang 3D, pindah halaman, tab, game, suara tombol
+js/main.js      → bintang 3D, pindah halaman, tab, suara tombol
 ```
 
 ## Ganti foto
@@ -30,16 +30,19 @@ Kalau foto gagal dimuat, otomatis tampil avatar "RN".
 2. Di Vercel: **Add New → Project → pilih repo** → Framework Preset: **Other** → **Deploy**.
    Tidak perlu build command dan output directory.
 
-## Isi link Preview & File GitHub
-Di `index.html`, tiap kartu proyek punya dua atribut kosong. Isi dengan link lengkap (`https://...`):
+## Isi link Saluran WA & Sosmed
+Di tab **Saluran WA** dan **Sosmed** (`index.html`), tiap tombol punya atribut `data-link` yang masih kosong. Isi dengan link lengkap (`https://...`):
 ```html
-<article class="card tilt" data-tilt="8" data-preview="https://nama-proyek.vercel.app" data-repo="https://github.com/username/nama-repo">
+<a class="btn solid" data-link="https://whatsapp.com/channel/KODE-SALURAN-KAMU">Ikuti Saluran</a>
+<a class="tile sr" data-link="https://instagram.com/username">...</a>
 ```
-- `data-preview` → tombol **Preview** (website yang sudah live)
-- `data-repo` → tombol **File GitHub** (repo berisi file proyek)
+Kalau masih kosong, tombol menampilkan pesan "link belum diisi". GitHub sudah terisi.
 
-Kalau masih kosong, tombol menampilkan pesan "link belum diisi".
+## Tampilan
+- **Mode hitam / putih**: tombol bulat setengah di pojok kanan bawah (pilihan tersimpan di browser).
+- **Liquid glass**: semua tombol, bar, dan kartu. Di Chrome/Edge tetesan penanda punya efek pembiasan cahaya; di Safari/Firefox otomatis kaca blur biasa.
+- **Tetesan liquid bisa diseret**: di navigasi atas dan bar tab Portofolio. Tidak bisa keluar dari bar, dan menempel ke tab terdekat saat dilepas.
+- **Animasi scroll**: elemen muncul bertahap saat masuk layar, bintang melesat mengikuti scroll, parallax foto, garis progres di atas.
 
 ## Tombol & suara
-- Semua tombol memakai gaya liquid glass (`.btn`, `.tab`, navigasi, tombol suara).
 - Suara klik dibuat dengan Web Audio (tanpa file audio). Tombol speaker di pojok kanan bawah untuk menyalakan/mematikan suara.

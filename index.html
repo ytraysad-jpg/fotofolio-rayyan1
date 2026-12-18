@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Portofolio Muhammad Rayyan Nafis, pelajar PPLG/RPL SMK 1 Bangkinang.">
-<meta name="theme-color" content="#02030a">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#000000">
+<!-- Pasang tema tersimpan sebelum halaman tampil (mencegah kedip) -->
+<script>try{var t=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark');if(t==='light')document.querySelector('meta[name=theme-color]').setAttribute('content','#f2f2f2')}catch(e){}</script>
 <!-- Ikon tab browser -->
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
@@ -29,15 +32,19 @@
 <noscript><style>.page[hidden]{display:flex!important}</style></noscript>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs id="lensDefs"><linearGradient id="gGame" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#b293ff"/><stop offset="1" stop-color="#6d28d9"/></linearGradient><linearGradient id="gHtml" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#ff7a45"/><stop offset="1" stop-color="#d93a12"/></linearGradient><linearGradient id="gCss" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#4f8dff"/><stop offset="1" stop-color="#1740d6"/></linearGradient><linearGradient id="gJs" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#ffe94a"/><stop offset="1" stop-color="#f0a800"/></linearGradient><linearGradient id="gSb" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#3ee09a"/><stop offset="1" stop-color="#0b9a63"/></linearGradient><linearGradient id="gSql" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#3cc4ff"/><stop offset="1" stop-color="#1560d0"/></linearGradient><linearGradient id="gJava" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#ffa63d"/><stop offset="1" stop-color="#e4540a"/></linearGradient><linearGradient id="gWa" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#6ff59a"/><stop offset="1" stop-color="#0fa84a"/></linearGradient><linearGradient id="gTt" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#25f4ee"/><stop offset="1" stop-color="#fe2c55"/></linearGradient><linearGradient id="gYt" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#ff7b7b"/><stop offset="1" stop-color="#d10000"/></linearGradient><linearGradient id="gIg" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" stop-color="#feda75"/><stop offset=".3" stop-color="#fa7e1e"/><stop offset=".55" stop-color="#d62976"/><stop offset=".8" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient><linearGradient id="gInk" gradientUnits="userSpaceOnUse" x1="3" y1="3" x2="21" y2="21"><stop offset="0" style="stop-color:var(--ink)"/><stop offset="1" style="stop-color:var(--ink);stop-opacity:.45"/></linearGradient>
   <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
-  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M12 5C6.5 5 2.4 8.6 1 12c1.4 3.4 5.5 7 11 7s9.6-3.6 11-7c-1.4-3.4-5.5-7-11-7zm0 11.2a4.2 4.2 0 1 1 0-8.4 4.2 4.2 0 0 1 0 8.4zm0-6.6a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><g fill="none" style="stroke:var(--si,currentColor)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9.2 8.4c-.4.9.2 2.6 1.9 4.3 1.7 1.7 3.4 2.3 4.3 1.9l.7-1.1-2-1.2-.9.7c-.8-.3-1.6-1-2-1.8l.7-.9-1.2-2z"/></g></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" style="stroke:var(--si,currentColor)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.3" cy="6.7" r="1.1" style="fill:var(--sf,currentColor)"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><g fill="none" style="stroke:var(--si,currentColor)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5v10.2a3.7 3.7 0 1 1-3.7-3.7"/><path d="M14 3.5c.3 2.5 2 4.2 4.8 4.4"/></g></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" style="stroke:var(--si,currentColor)" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" style="fill:var(--sf,currentColor)"/></symbol>
 </defs></svg>
-<div id="loader" role="status" aria-live="polite"><div class="ld"><b><span id="pct">0</span><small>%</small></b><div class="bar"><i id="barFill"></i></div><p>Memuat aset...</p></div></div>
+<div id="loader" role="status" aria-label="Memuat"><div class="ld"><svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="44"/><circle class="arc" id="barFill" cx="50" cy="50" r="44" pathLength="100"/></svg><i class="dot"></i></div></div>
+<div class="amb" aria-hidden="true"><i></i><i></i><i></i></div>
 <canvas id="stars" aria-hidden="true"></canvas>
 
-<nav class="pill" aria-label="Navigasi utama">
-  <span id="navInd" aria-hidden="true"></span><a href="#home" class="on">Home</a><a href="#tentang">Tentang</a><a href="#portofolio">Portofolio</a>
+<nav class="pill" id="navBar" aria-label="Navigasi utama">
+  <a href="#home" class="on">Home</a><a href="#tentang">Tentang</a><a href="#portofolio">Portofolio</a><span class="thumb" id="navInd" aria-hidden="true"></span>
 </nav>
 
 <main>
@@ -50,7 +57,7 @@
       <p class="lede rv">Saya suka membangun website, bereksperimen dengan game, dan merancang ide digital yang bermanfaat. Belajar, membangun, lalu membagikan.</p>
       <div class="actions rv"><a class="btn solid" href="#portofolio">Lihat Proyek →</a><a class="btn" href="#tentang">Tentang Saya</a></div>
       </div>
-      <div class="avatar rv"><img id="fotoHome" src="img/foto-profil.jpg" width="480" height="480" referrerpolicy="no-referrer" alt="Foto Muhammad Rayyan Nafis memakai seragam sekolah"></div>
+      <div class="avatar rv" data-par="-.08"><img id="fotoHome" src="img/foto-profil.jpg" width="480" height="480" referrerpolicy="no-referrer" alt="Foto Muhammad Rayyan Nafis memakai seragam sekolah"></div>
     </div>
   </section>
 
@@ -61,7 +68,7 @@
           <h2 class="hi"><span class="grad">Hi, I'm</span><span>Muhammad Rayyan Nafis</span></h2>
           <a class="btn solid" href="#portofolio">Lihat Proyek →</a>
         </div>
-        <div class="photo rv tilt" data-tilt="10">
+        <div class="photo rv tilt" data-tilt="10" data-par="-.05">
           <!-- =====================================================
              CARA GANTI FOTO
              Ganti isi src="..." di bawah ini dengan salah satu:
@@ -77,15 +84,15 @@
           <div class="stack">
             <h3 class="st-h">Tech Stack</h3>
             <ul class="tech-list">
-              <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10a5 5 0 0 1 4.9 4l.9 4.6a2.5 2.5 0 0 1-4.4 2L16.5 15h-9L5.6 17.6a2.5 2.5 0 0 1-4.4-2L2.1 11A5 5 0 0 1 7 7z" fill="#a78bfa"/><path d="M7.2 9.8v4.4M5 12h4.4" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><circle cx="16.2" cy="11.2" r="1.1" fill="#fff"/><circle cx="18.6" cy="13.4" r="1.1" fill="#fff"/></svg><span>Game</span></li>
-              <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2l1.6 18L12 22l7.4-2L21 2z" fill="#e44d26"/><path d="M12 20.4l6-1.7L19.4 3H12z" fill="#f16529"/><path d="M7.3 6.5h9.6l-.2 2H9.5l.2 2h6.8l-.5 5.7-4 1.1-4-1.1-.2-2.5h2l.1 1.3 2.1.6 2.1-.6.2-2.6H7.5z" fill="#fff"/></svg><span>HTML</span></li>
-              <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 2l1.6 18L12 22l7.4-2L21 2z" fill="#1572b6"/><path d="M12 20.4l6-1.7L19.4 3H12z" fill="#33a9dc"/><path d="M7.3 6.5h9.6l-.2 2H9.6l.2 2h6.7l-.5 5.7-4 1.1-4-1.1-.2-2.5h2l.1 1.3 2.1.6 2.1-.6.2-2.6H7.5z" fill="#fff"/></svg><span>CSS</span></li>
-              <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" fill="#f7df1e"/><text x="20" y="19" text-anchor="end" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="9.5" fill="#1a1a1a">JS</text></svg><span>JavaScript</span></li>
-              <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z" fill="#3ecf8e"/></svg><span>Supabase</span></li>
-              <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#7db4ff" stroke-width="1.7" stroke-linecap="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><span>SQL</span></li>
-              <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-linecap="round"><path d="M9 2.5c2.2 2.6-2 3.6 0 6.3M13.2 2.5c2.2 2.6-2 3.6 0 6.3" stroke="#e76f00" stroke-width="1.6"/><path d="M4.5 12h11v3.8a4 4 0 0 1-4 4h-3a4 4 0 0 1-4-4z" fill="#5382a1"/><path d="M15.5 13.2h1.2a2.2 2.2 0 0 1 0 4.4h-1.6" stroke="#5382a1" stroke-width="1.6"/><path d="M3.5 22h13" stroke="#5382a1" stroke-width="1.6"/></svg><span>Java</span></li>
-              <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l10 18H2z" fill="#fff"/></svg><span>Vercel</span></li>
-              <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="#f3f6ff"><use href="#i-github"/></svg><span>GitHub</span></li>
+              <li class="sr"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="m" d="M7 7h10a5 5 0 0 1 4.9 4l.9 4.6a2.5 2.5 0 0 1-4.4 2L16.5 15h-9L5.6 17.6a2.5 2.5 0 0 1-4.4-2L2.1 11A5 5 0 0 1 7 7z"/><path class="ns" d="M7.2 9.8v4.4M5 12h4.4"/><circle class="n" cx="16.2" cy="11.2" r="1.1"/><circle class="n" cx="18.6" cy="13.4" r="1.1"/></svg><span>Game</span></li>
+              <li class="sr"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="m2" d="M3 2l1.6 18L12 22l7.4-2L21 2z"/><path class="m" d="M12 20.4l6-1.7L19.4 3H12z"/><path class="n" d="M7.3 6.5h9.6l-.2 2H9.5l.2 2h6.8l-.5 5.7-4 1.1-4-1.1-.2-2.5h2l.1 1.3 2.1.6 2.1-.6.2-2.6H7.5z"/></svg><span>HTML</span></li>
+              <li class="sr"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="m2" d="M3 2l1.6 18L12 22l7.4-2L21 2z"/><path class="m" d="M12 20.4l6-1.7L19.4 3H12z"/><path class="n" d="M7.3 6.5h9.6l-.2 2H9.6l.2 2h6.7l-.5 5.7-4 1.1-4-1.1-.2-2.5h2l.1 1.3 2.1.6 2.1-.6.2-2.6H7.5z"/></svg><span>CSS</span></li>
+              <li class="sr"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="m" x="2" y="2" width="20" height="20" rx="3"/><text class="n" x="20" y="19" text-anchor="end" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="9.5">JS</text></svg><span>JavaScript</span></li>
+              <li class="sr"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="m" d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/></svg><span>Supabase</span></li>
+              <li class="sr"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="s"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g></svg><span>SQL</span></li>
+              <li class="sr"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="s"><path d="M9 2.5c2.2 2.6-2 3.6 0 6.3M13.2 2.5c2.2 2.6-2 3.6 0 6.3"/><path d="M15.5 13.2h1.2a2.2 2.2 0 0 1 0 4.4h-1.6"/><path d="M3.5 22h13"/></g><path class="m" d="M4.5 12h11v3.8a4 4 0 0 1-4 4h-3a4 4 0 0 1-4-4z"/></svg><span>Java</span></li>
+              <li class="sr"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="m" d="M12 3l10 18H2z"/></svg><span>Vercel</span></li>
+              <li class="sr"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><use href="#i-github"/></svg><span>GitHub</span></li>
             </ul>
           </div>
         </div>
@@ -95,55 +102,74 @@
 
   <section id="portofolio" class="page" hidden>
     <div class="wrap">
-      <div class="head rv"><h2>Portofolio</h2><p>Proyek, perjalanan pendidikan, dan sedikit hiburan.</p></div>
-      <div class="tabs rv" role="tablist" aria-label="Isi portofolio">
+      <div class="head rv"><h2>Portofolio</h2><p>Proyek, perjalanan pendidikan, dan tempat mengikuti saya.</p></div>
+      <div class="tabs rv" id="tabBar" role="tablist" aria-label="Isi portofolio">
         <button class="tab" role="tab" id="t-proyek" aria-controls="p-proyek" aria-selected="true">Proyek</button>
         <button class="tab" role="tab" id="t-edu" aria-controls="p-edu" aria-selected="false" tabindex="-1">Pendidikan</button>
-        <button class="tab" role="tab" id="t-game" aria-controls="p-game" aria-selected="false" tabindex="-1">Game</button>
+        <button class="tab" role="tab" id="t-wa" aria-controls="p-wa" aria-selected="false" tabindex="-1">Saluran WA</button>
+        <button class="tab" role="tab" id="t-sosmed" aria-controls="p-sosmed" aria-selected="false" tabindex="-1">Sosmed</button>
+        <span class="thumb" id="tabInd" aria-hidden="true"></span>
       </div>
+      <p class="hint rv">Tahan dan geser tetesan kaca untuk pindah tab</p>
 
       <div class="panel" role="tabpanel" id="p-proyek" aria-labelledby="t-proyek">
         <div class="grid">
-          <article class="card tilt" data-tilt="8" data-preview="" data-repo=""><p class="tag">Game web · Konsep</p><h3>PetVerse</h3><p>Game koleksi pet dengan telur, tingkat kelangkaan, dan database online bersama.</p><ul><li>Telur dan tingkat kelangkaan (rarity)</li><li>Koleksi dan upgrade pet</li><li>Tanaman yang dijual di toko</li></ul><span class="tech">HTML · JavaScript · SQL</span><div class="acts"><a class="btn solid sm" data-act="preview" aria-label="Preview PetVerse"><svg width="17" height="17" aria-hidden="true"><use href="#i-eye"/></svg>Preview</a><a class="btn sm" data-act="repo" aria-label="File PetVerse di GitHub"><svg width="17" height="17" aria-hidden="true"><use href="#i-github"/></svg>File GitHub</a></div></article>
-          <article class="card tilt" data-tilt="8" data-preview="" data-repo=""><p class="tag">Website · Eksperimen</p><h3>NusaMod</h3><p>Website add-on dengan profil, misi harian, redeem code, dan akun premium.</p><ul><li>Profil pengguna dan misi harian</li><li>Redeem code</li><li>Add-on premium dan centang biru</li></ul><span class="tech">HTML · JavaScript · Supabase</span><div class="acts"><a class="btn solid sm" data-act="preview" aria-label="Preview NusaMod"><svg width="17" height="17" aria-hidden="true"><use href="#i-eye"/></svg>Preview</a><a class="btn sm" data-act="repo" aria-label="File NusaMod di GitHub"><svg width="17" height="17" aria-hidden="true"><use href="#i-github"/></svg>File GitHub</a></div></article>
-          <article class="card tilt" data-tilt="8" data-preview="" data-repo=""><p class="tag">Plugin · Belajar</p><h3>ChatGuard</h3><p>Plugin Paper yang membisukan kata kasar dan menghukum spam di chat.</p><ul><li>Mute 5 menit untuk kata kasar</li><li>Ban 3 jam untuk spam chat</li><li>Berjalan di Paper 1.21.11</li></ul><span class="tech">Java · Paper API</span><div class="acts"><a class="btn solid sm" data-act="preview" aria-label="Preview ChatGuard"><svg width="17" height="17" aria-hidden="true"><use href="#i-eye"/></svg>Preview</a><a class="btn sm" data-act="repo" aria-label="File ChatGuard di GitHub"><svg width="17" height="17" aria-hidden="true"><use href="#i-github"/></svg>File GitHub</a></div></article>
-          <article class="card tilt" data-tilt="8" data-preview="" data-repo=""><p class="tag">Web app · Ide</p><h3>StudyFlow</h3><p>Alat bantu belajar berupa timer, daftar tugas, dan catatan ringan.</p><ul><li>Timer fokus</li><li>Daftar tugas</li><li>Catatan ringan</li></ul><span class="tech">HTML · CSS · JavaScript</span><div class="acts"><a class="btn solid sm" data-act="preview" aria-label="Preview StudyFlow"><svg width="17" height="17" aria-hidden="true"><use href="#i-eye"/></svg>Preview</a><a class="btn sm" data-act="repo" aria-label="File StudyFlow di GitHub"><svg width="17" height="17" aria-hidden="true"><use href="#i-github"/></svg>File GitHub</a></div></article>
+          <div class="cw sr"><article class="card tilt" data-tilt="8"><p class="tag">Game web · Konsep</p><h3>PetVerse</h3><p>Game koleksi pet dengan telur, tingkat kelangkaan, dan database online bersama.</p><ul><li>Telur dan tingkat kelangkaan (rarity)</li><li>Koleksi dan upgrade pet</li><li>Tanaman yang dijual di toko</li></ul><span class="tech">HTML · JavaScript · SQL</span></article></div>
+          <div class="cw sr"><article class="card tilt" data-tilt="8"><p class="tag">Website · Eksperimen</p><h3>NusaMod</h3><p>Website add-on dengan profil, misi harian, redeem code, dan akun premium.</p><ul><li>Profil pengguna dan misi harian</li><li>Redeem code</li><li>Add-on premium dan centang biru</li></ul><span class="tech">HTML · JavaScript · Supabase</span></article></div>
+          <div class="cw sr"><article class="card tilt" data-tilt="8"><p class="tag">Plugin · Belajar</p><h3>ChatGuard</h3><p>Plugin Paper yang membisukan kata kasar dan menghukum spam di chat.</p><ul><li>Mute 5 menit untuk kata kasar</li><li>Ban 3 jam untuk spam chat</li><li>Berjalan di Paper 1.21.11</li></ul><span class="tech">Java · Paper API</span></article></div>
+          <div class="cw sr"><article class="card tilt" data-tilt="8"><p class="tag">Web app · Ide</p><h3>StudyFlow</h3><p>Alat bantu belajar berupa timer, daftar tugas, dan catatan ringan.</p><ul><li>Timer fokus</li><li>Daftar tugas</li><li>Catatan ringan</li></ul><span class="tech">HTML · CSS · JavaScript</span></article></div>
         </div>
       </div>
 
       <div class="panel" role="tabpanel" id="p-edu" aria-labelledby="t-edu" hidden>
         <ol class="edu">
-          <li><span class="k">TK</span><b>Tali Kasih Sayang</b></li>
-          <li><span class="k">SD</span><b>SDN 006 Jl. Sisingamangaraja</b></li>
-          <li><span class="k">SMP</span><b>SMP 1 Bangkinang Kota</b></li>
-          <li><span class="k">SMK</span><b>SMK 1 Bangkinang · PPLG / RPL</b><em>sekarang</em></li>
+          <li class="sr"><span class="k">TK</span><b>Tali Kasih Sayang</b></li>
+          <li class="sr"><span class="k">SD</span><b>SDN 006 Jl. Sisingamangaraja</b></li>
+          <li class="sr"><span class="k">SMP</span><b>SMP 1 Bangkinang Kota</b></li>
+          <li class="sr"><span class="k">SMK</span><b>SMK 1 Bangkinang · PPLG / RPL</b><em>sekarang</em></li>
         </ol>
       </div>
 
-      <div class="panel" role="tabpanel" id="p-game" aria-labelledby="t-game" hidden>
-        <div class="game">
-          <p style="margin:0 0 16px;color:var(--muted)">Aku memilih angka dari 1 sampai 10. Kamu punya 4 kesempatan untuk menebaknya.</p>
-          <p class="info"><span id="nyawa" aria-label="Sisa kesempatan">♥♥♥♥</span><span id="rekor">Rekor: belum ada</span></p>
-          <div class="go">
-            <input id="tebakan" type="number" inputmode="numeric" min="1" max="10" placeholder="1–10" aria-label="Tebakan kamu">
-            <button class="btn solid" id="btnTebak" type="button">Tebak</button>
-            <button class="btn" id="btnUlang" type="button">Main lagi</button>
+      <!-- =====================================================
+         ISI LINK: tempel link lengkap (https://...) di data-link.
+         Kalau masih kosong, tombol menampilkan "link belum diisi".
+         ===================================================== -->
+      <div class="panel" role="tabpanel" id="p-wa" aria-labelledby="t-wa" hidden>
+        <div class="wa sr">
+          <div class="big"><svg aria-hidden="true"><use href="#i-wa"/></svg></div>
+          <div>
+            <p class="tag">Saluran WhatsApp</p>
+            <h3>Ikuti saluran WhatsApp saya</h3>
+            <p>Kabar proyek terbaru, update website, dan catatan belajar langsung di WhatsApp.</p>
+            <a class="btn solid" data-link="https://whatsapp.com/channel/0029VbDB8IHKWEKou8sjXr38" aria-label="Ikuti saluran WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg>Ikuti Saluran</a>
           </div>
-          <p id="pesanGame" role="status" aria-live="polite">Ketik angka lalu tekan Tebak.</p>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-sosmed" aria-labelledby="t-sosmed" hidden>
+        <div class="link-grid">
+          <a class="tile sr" data-link="https://github.com/ytraysad-jpg" aria-label="GitHub"><span class="ti"><svg aria-hidden="true" fill="currentColor"><use href="#i-github"/></svg></span><span class="tt"><b>GitHub</b><small>@ytraysad-jpg</small></span><span class="ar" aria-hidden="true">↗</span></a>
+          <a class="tile sr" data-link="" aria-label="Instagram"><span class="ti"><svg aria-hidden="true"><use href="#i-ig"/></svg></span><span class="tt"><b>Instagram</b><small>Ikuti di Instagram</small></span><span class="ar" aria-hidden="true">↗</span></a>
+          <a class="tile sr" data-link="https://www.tiktok.com/@sernamejw?_r=1&amp;_t=ZS-9ByeAKEOtXQ" aria-label="TikTok"><span class="ti"><svg aria-hidden="true"><use href="#i-tt"/></svg></span><span class="tt"><b>TikTok</b><small>@sernamejw</small></span><span class="ar" aria-hidden="true">↗</span></a>
+          <a class="tile sr" data-link="" aria-label="YouTube"><span class="ti"><svg aria-hidden="true"><use href="#i-yt"/></svg></span><span class="tt"><b>YouTube</b><small>Tonton di YouTube</small></span><span class="ar" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer>© <span id="thn"></span> Muhammad Rayyan Nafis <a href="#home">Kembali ke Home ↑</a></footer>
+<footer class="rv">© <span id="thn"></span> Muhammad Rayyan Nafis <a href="#home">Kembali ke Home ↑</a></footer>
 
 <div id="toast" role="status" aria-live="polite"></div>
-<button id="sfx" class="btn icon" type="button" aria-pressed="true" aria-label="Suara tombol: nyala">
-  <svg width="22" height="22" class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.6 8.6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-  <svg width="22" height="22" class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M17 9.5l5 5M22 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+<button id="theme" class="btn icon fab" type="button" aria-label="Ganti mode hitam atau putih">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+</button>
+<button id="sfx" class="btn icon fab" type="button" aria-pressed="true" aria-label="Suara tombol: nyala">
+  <svg class="on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.6 8.6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+  <svg class="off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M17 9.5l5 5M22 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
 </button>
 
+<script src="js/klik.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>
